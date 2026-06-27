@@ -1,7 +1,5 @@
 # ⚙️ How to Run Locally
-## To run this application on your local machine, follow these steps:
-
-To run this application on your local machine, follow these steps:
+### To run this application on your local machine, follow these steps:
 
     1. Make sure you have Node.js installed.
 
