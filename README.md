@@ -1,4 +1,25 @@
-# 📝 ToDo List Application
+# ⚙️ How to Run Locally
+## To run this application on your local machine, follow these steps:
+
+To run this application on your local machine, follow these steps:
+
+    1. Make sure you have Node.js installed.
+
+    2. Open your terminal and navigate to the project directory.
+
+    3. Install the required dependencies (Express):
+
+    npm install
+
+    4. Start the backend server:
+
+    node server.js
+
+    5. Open your web browser and navigate to:
+
+    http://localhost:3000
+
+## 📝 ToDo List Application
 
 A simple, modern, and responsive web app for managing daily tasks (a to-do list app) that runs directly in your browser. It’s a convenient tool for boosting productivity, designed to help you plan your tasks quickly and efficiently.
 
